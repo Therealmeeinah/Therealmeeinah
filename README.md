@@ -17,7 +17,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-E879A9?style=flat-square" alt="Status: learning and building">
-  <img src="https://komarev.com/ghpvc/?username=Therealmeeinah&label=PROFILE%20VIEWS&color=E879A9&style=flat-square" alt="Profile views">
 </p>
 
 <p align="center">
@@ -220,4 +219,8 @@ learning in public
   <a href="https://www.linkedin.com/in/omowunmi-ameenah-0758a141a/"><img src="https://img.shields.io/badge/LinkedIn-Omowunmi%20Ameenah-E879A9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D12" alt="LinkedIn: Omowunmi Ameenah"></a>
   <img src="https://img.shields.io/badge/X-Handle%20to%20be%20added-6E6E7A?style=for-the-badge&logo=x&logoColor=white&labelColor=0D0D12" alt="X profile: handle to be added">
   <a href="mailto:omidanmeenah@gmail.com"><img src="https://img.shields.io/badge/Email-omidanmeenah%40gmail.com-E879A9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0D12" alt="Email: omidanmeenah@gmail.com"></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Therealmeeinah&label=PROFILE%20VIEWS&color=E879A9&style=flat-square" alt="Profile views">
 </p>
