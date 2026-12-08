@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="heroDarkTitle heroDarkDesc">
+  <title id="heroDarkTitle">Omowunmi Ameenah — AI Engineer and Automation Specialist</title>
+  <desc id="heroDarkDesc">A dark editorial banner with blush pink accents and a subtle orbital network motif.</desc>
+
+  <defs>
+    <linearGradient id="blushDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9C6DA"/>
+      <stop offset="0.55" stop-color="#E879A9"/>
+      <stop offset="1" stop-color="#B85C8A"/>
+    </linearGradient>
+    <radialGradient id="glowDark" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#E879A9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#E879A9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridDark" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#F9C6DA" fill-opacity="0.10"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="380" rx="28" fill="#0A0A0F"/>
+  <rect width="1200" height="380" rx="28" fill="url(#gridDark)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="27" fill="none" stroke="#F9C6DA" stroke-opacity="0.15"/>
+
+  <circle cx="1000" cy="190" r="180" fill="url(#glowDark)"/>
+
+  <g fill="none" stroke="#F9C6DA" stroke-opacity="0.18">
+    <ellipse cx="1000" cy="190" rx="170" ry="80" transform="rotate(-24 1000 190)"/>
+    <ellipse cx="1000" cy="190" rx="132" ry="132" stroke-opacity="0.10"/>
+    <ellipse cx="1000" cy="190" rx="92" ry="42" transform="rotate(36 1000 190)" stroke-opacity="0.14"/>
+  </g>
+
+  <g stroke="#E879A9" stroke-opacity="0.35">
+    <line x1="1000" y1="190" x2="863" y2="122"/>
+    <line x1="1000" y1="190" x2="1128" y2="256"/>
+    <line x1="1000" y1="190" x2="1094" y2="112"/>
+  </g>
+
+  <g fill="#E879A9">
+    <circle cx="1000" cy="190" r="5"/>
+    <circle cx="863" cy="122" r="3.5" fill-opacity="0.8"/>
+    <circle cx="1128" cy="256" r="3" fill-opacity="0.6"/>
+    <circle cx="1094" cy="112" r="2.5" fill-opacity="0.7"/>
+  </g>
+
+  <text x="76" y="82" fill="#F9C6DA" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="4.5">PORTFOLIO / 2026</text>
+  <text x="72" y="192" fill="#F7F4F6" font-family="Georgia, 'Times New Roman', serif" font-size="80" letter-spacing="1">OMOWUNMI</text>
+  <text x="72" y="278" fill="#F7F4F6" font-family="Georgia, 'Times New Roman', serif" font-size="80" letter-spacing="1">AMEENAH</text>
+
+  <line x1="76" y1="312" x2="300" y2="312" stroke="url(#blushDark)" stroke-width="2"/>
+  <text x="76" y="345" fill="#B9B4BC" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="2.4">AI ENGINEERING · AUTOMATION</text>
+</svg>
