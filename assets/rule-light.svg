@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="presentation" aria-hidden="true">
   <defs>
     <linearGradient id="ruleLight" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#C2185B" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#C2185B" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#C2185B" stop-opacity="0"/>
+      <stop offset="0" stop-color="#A84E66" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#A84E66" stop-opacity="0.60"/>
+      <stop offset="1" stop-color="#A84E66" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <line x1="0" y1="12" x2="1200" y2="12" stroke="url(#ruleLight)" stroke-width="1"/>
-  <path d="M600 6 L606 12 L600 18 L594 12 Z" fill="#C2185B" fill-opacity="0.8"/>
+  <path d="M600 6 L606 12 L600 18 L594 12 Z" fill="#A84E66" fill-opacity="0.85"/>
 </svg>
